@@ -1,0 +1,12 @@
+[package]
+name = "larp-shader"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "GPL-3.0-or-later"
+description = "The parts of VODKA's larp-shader that read a title's shader container and its GFX10 code"
+publish = false
+
+[dependencies]
+thiserror = "2.0.21"
+zlib-rs = { version = "0.6.8", default-features = false, features = ["std"] }
