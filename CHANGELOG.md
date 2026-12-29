@@ -1,5 +1,64 @@
 # Changes
 
+## 1.6.0
+
+- NEW: *Wet film* slider (F1, both tabs): an oily, wet shine that goes beyond Shine 100%. 0% is the old look
+- NEW: *Wet look* preset: black, completely smooth, no pattern
+- Your own presets look the same as before
+- UPDATING: close the game and the launcher, run the new `Install.bat`. Settings and presets stay
+
+## 1.5.0
+
+- NEW: Smoothing (F1 > *Advanced*): Auto / Off / Strong. Smooth nylon at 1080p instead of dots
+- NEW: Vodka Continued is supported, and the installer finds it
+- Auto is off at 4K, so nothing changes there. At 1440p it is light
+- At 1080p Auto hides the leg tattoo. Choose Off to see it
+- UPDATING: close the game and the launcher, run the new `Install.bat`. Settings and presets stay
+
+## 1.4.2
+
+- **Hotkeys**: the key for the menu and the one for the next preset can be changed, *Advanced*, *Hotkeys*. Alone or with
+  Ctrl, Shift or Alt, saved at once. F1 and F11 stay the defaults. In the ini: `menu_key`, `next_preset_key`
+  (`profile_key` is still read).
+- RivaTuner (RTSS) and ScriptHookVI: presets, length and lace show at once again. They showed late or not at all while
+  another mod or overlay held the submissions to the card. The fix goes by what is measured, not by names. Confirmed in
+  the game with both.
+- With the menu closed no input hook of this mod is in place any more; those the open menu needs come and go with it.
+  A controller was never hooked.
+- Kerosene: the D-pad, A and X no longer reach the game while its menu is open. This mod left the memory page with the game's
+  import writable, so Kerosene did not find the game's controller functions. Every page written to now gets its
+  protection back, and the log and *Copy report* say so. Confirmed in the game.
+- **Copy report** also lists what is loaded for input, what this mod has in place, and the keys.
+- The log's first line names the keys. The README has the item numbers of the latest Leonida Outfitters.
+- Now confirmed in the game: the fixes of 1.4.1 for Larp More Better's older layout (0.8.1) and for VISE. The one for
+  MFGUnlocker was confirmed later.
+
+## 1.4.1
+
+The first two fixes were made from players' reports and the source of Larp More Better, and tried with small stand-ins.
+Since confirmed in the game: the older layout, VISE and MFGUnlocker.
+
+- Larp More Better's older layout (`bin\larp.exe`): a fix for the missing nylon. The game is mapped before the mods
+  there, and 1.4.0 waited for something that was over.
+- A fix for the menu that did not come up with MFGUnlocker, and with VISE in that older layout.
+
+Also new:
+
+- The menu and the Status say it when the preset is *Original*, the game's own look without nylon.
+- The log says more: layout, graphics card, frame generation, mods, which textures were not changed and why, and a
+  `CONFLICT` line when another mod keeps calls from this one.
+- **Copy report** on the *Advanced* page.
+
+## 1.4.0
+
+- Works with Larp More Better (LMB): nylon, lace and the F1 menu
+- The installer now asks: VODKA, Larp More Better or both
+- Clearer log and status messages
+
+## 1.3.2
+
+- Presets now also save the lace pattern, lace color, lace height, length and top edge.
+
 ## 1.3.1
 
 - No more skin through the leg when the lace is narrow and the stocking long: the cloth is stretched from below the

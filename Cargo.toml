@@ -3,19 +3,30 @@ members = ["crates/larp-shader"]
 
 [package]
 name = "lucia-nylon"
-version = "1.3.1"
-# The one place for the names: package.ps1 puts them into the player's files. (With an address for
-# the source: `repository = "..."`, and a word on it in README.md and installer\README.txt.)
+version = "1.6.0"
+# The one place for the names: package.ps1 puts them into the player's files. (The address of the
+# source is in README.md and installer\README.txt too.)
 authors = ["majkremes", "Claude (AI, Anthropic)"]
 edition = "2024"
 rust-version = "1.88"
 license = "GPL-3.0-or-later"
-description = "GTA 6 Lucia Nylon Mod: sheer nylon for Lucia's stockings, a DLL for the VODKA runner's mods folder"
+repository = "https://github.com/majkremes/gta6-lucia-nylon-mod"
+description = "GTA 6 Lucia Nylon Mod: sheer nylon for Lucia's stockings, a DLL for the mods folder of VODKA or Larp More Better"
 publish = false
 
 [lib]
 name = "LuciaNylon"
 crate-type = ["cdylib", "rlib"]
+
+# For tests: a stand-in for mods that wrap the swap chain.
+[[example]]
+name = "wrapper"
+crate-type = ["cdylib"]
+
+# For tests: a stand-in for overlays that take over the submissions.
+[[example]]
+name = "overlay"
+crate-type = ["cdylib"]
 
 [dependencies]
 larp-shader = { path = "crates/larp-shader" }
@@ -32,9 +43,12 @@ windows = { version = "0.62.2", features = [
     "Win32_Graphics_Dxgi",
     "Win32_Graphics_Gdi",
     "Win32_Security",
+    "Win32_System_DataExchange",
     "Win32_System_Diagnostics_Debug",
     "Win32_System_LibraryLoader",
     "Win32_System_Memory",
+    "Win32_System_ProcessStatus",
+    "Win32_System_StationsAndDesktops",
     "Win32_System_SystemInformation",
     "Win32_System_SystemServices",
     "Win32_System_Threading",
